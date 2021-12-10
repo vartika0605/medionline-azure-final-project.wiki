@@ -1,1 +1,1 @@
-Welcome to the medionline-azure-final-project wiki!
+Welcome to the medi-online-azure-final-project wiki!
